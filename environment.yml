@@ -1,0 +1,12 @@
+name: invoices
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - PySide6
+    - PyMuPDF
+    - pdfplumber
+    - pyinstaller
